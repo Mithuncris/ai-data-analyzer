@@ -1,0 +1,25 @@
+# Set default behavior for all files
+* text=auto
+
+# Python files should use LF
+*.py text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# CSV files should use LF
+*.csv text eol=lf
+
+# Windows batch files should use CRLF
+*.bat text eol=crlf
+
+# Binary files should not be modified
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.exe binary
+*.dll binary
