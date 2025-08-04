@@ -15,9 +15,6 @@ from datetime import datetime
 
 app = FastAPI()
 
-# Create database tables (if needed)
-# Base.metadata.create_all(bind=engine)  # Uncomment if you want to create tables on startup
-
 # Allow CORS for frontend
 app.add_middleware(
     CORSMiddleware,
